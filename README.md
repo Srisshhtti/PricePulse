@@ -236,12 +236,3 @@ Configure backend CORS settings to allow requests from the deployed frontend dom
 - Historical price analytics and insights.
 - Advanced product filtering and sorting.
 
----
-
-## License
-
-This project is intended for educational and portfolio purposes. A separate license file can be added if the project is distributed under a specific open-source license.
-
----
-
-**PricePulse — Making product price comparison more transparent, organized, and data-driven.**
