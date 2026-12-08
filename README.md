@@ -1,5 +1,9 @@
 
-# PricePulse — Multi-Retailer Price Intelligence
+# PricePulse
+
+🚀 Live Demo: https://pricepulse-6i0.pages.dev
+
+A multi-retailer price comparison and tracking platform for comparing product prices and availability across online stores.
 
 **Compare product offers. Track prices. Monitor availability. Make informed buying decisions.**
 
